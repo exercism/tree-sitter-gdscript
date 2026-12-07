@@ -116,7 +116,7 @@ static inline bool skip_whitespace(TSLexer *lexer, uint32_t *indent_length,
         skip(lexer);
         return true;
     } else if (lexer->lookahead == '\t') {
-        *indent_length += 8;
+        *indent_length += 4;
         skip(lexer);
         return true;
     }

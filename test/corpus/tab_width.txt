@@ -1,0 +1,25 @@
+===================
+Tab counts as four columns
+===================
+
+func f(x):
+    	if x:
+			pass
+        else:
+    		pass
+
+---
+
+(source
+  (function_definition
+    (name)
+    (parameters
+      (identifier))
+    (body
+      (if_statement
+        (identifier)
+        (body
+          (pass_statement))
+        (else_clause
+          (body
+            (pass_statement)))))))
